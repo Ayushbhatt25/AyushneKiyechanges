@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react';
-import { motion, AnimatePresence } from 'framer-motion';
+import { motion } from 'framer-motion';
 
 const plans = [
   {
@@ -62,7 +62,6 @@ export default function Pricing() {
   }, []);
 
   const accentColor = isLight ? '#ef4444' : '#c8ff00';
-  const accentHover = isLight ? '#dc2626' : '#b3e600';
   const buttonGrad = isLight
     ? 'linear-gradient(90deg, #ef4444, #f87171)'
     : 'linear-gradient(90deg, #c8ff00, #82ff00)';
@@ -107,7 +106,6 @@ export default function Pricing() {
               index={index}
               isLight={isLight}
               accentColor={accentColor}
-              accentHover={accentHover}
               buttonGrad={buttonGrad}
               buttonGradHover={buttonGradHover}
               textPrimary={textPrimary}
@@ -129,7 +127,6 @@ function PricingCard({
   index,
   isLight,
   accentColor,
-  accentHover,
   buttonGrad,
   buttonGradHover,
   textPrimary,

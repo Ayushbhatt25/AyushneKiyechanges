@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { motion, useMotionValue, useSpring, useTransform } from 'framer-motion';
-import { ArrowRight, ArrowDown, Star, CheckCircle } from 'lucide-react';
+import { ArrowRight, ArrowDown, Star } from 'lucide-react';
 
 const typewriterWords = ['EXPERIENCES', 'BRANDS', 'PLATFORMS', 'PRODUCTS'];
 
@@ -21,8 +21,6 @@ function HeroCollage({ isLight }: { isLight: boolean }) {
     const cardBg = isLight ? 'rgba(255,255,255,0.94)' : 'rgba(14,14,14,0.88)';
     const cardBorder = isLight ? 'rgba(0,0,0,0.10)' : 'rgba(255,255,255,0.10)';
     const textPrimary = isLight ? '#0a0a0a' : '#f5f0e8';
-    const badgeBg = isLight ? 'rgba(255,255,255,0.92)' : 'rgba(20,20,20,0.9)';
-    const badgeBorder = isLight ? 'rgba(0,0,0,0.08)' : 'rgba(255,255,255,0.10)';
 
     return (
         <div style={{ position: 'relative', width: '100%', height: '100%' }}>
